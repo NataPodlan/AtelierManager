@@ -1,0 +1,6 @@
+CREATE SCHEMA hr;
+GO
+CREATE SCHEMA sales;
+GO
+CREATE SCHEMA production;
+GO
